@@ -1,0 +1,83 @@
+{
+  "common": {
+    "appName": "منصة إجراءات إسبري",
+    "loading": "جار التحميل...",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "create": "إنشاء",
+    "search": "بحث",
+    "filter": "تصفية",
+    "export": "تصدير",
+    "back": "رجوع",
+    "next": "التالي",
+    "previous": "السابق",
+    "confirm": "تأكيد",
+    "close": "إغلاق",
+    "yes": "نعم",
+    "no": "لا",
+    "all": "الكل",
+    "noResults": "لا توجد نتائج",
+    "error": "حدث خطأ",
+    "success": "نجاح",
+    "required": "مطلوب",
+    "actions": "إجراءات",
+    "status": "الحالة"
+  },
+  "nav": {
+    "dashboard": "لوحة التحكم",
+    "procedures": "الإجراءات",
+    "myRequests": "طلباتي",
+    "internships": "التدريب",
+    "events": "الفعاليات",
+    "finance": "المالية",
+    "messages": "الرسائل",
+    "notifications": "الإشعارات",
+    "admin": "الإدارة",
+    "users": "المستخدمون",
+    "departments": "الأقسام",
+    "analytics": "التحليلات",
+    "settings": "الإعدادات",
+    "profile": "الملف الشخصي",
+    "logout": "تسجيل الخروج",
+    "aiAssistant": "المساعد الذكي"
+  },
+  "auth": {
+    "login": "تسجيل الدخول",
+    "logout": "تسجيل الخروج",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "loginButton": "دخول",
+    "loginTitle": "مرحباً في منصة إسبري",
+    "loginSubtitle": "سجّل دخولك للوصول إلى إجراءاتك"
+  },
+  "procedures": {
+    "title": "الإجراءات",
+    "catalog": "كتالوج الإجراءات",
+    "initiate": "بدء",
+    "draft": "مسودة",
+    "published": "منشور",
+    "archived": "مؤرشف",
+    "steps": "الخطوات",
+    "step": "خطوة"
+  },
+  "roles": {
+    "student": "طالب",
+    "parent": "ولي الأمر",
+    "teacher": "أستاذ",
+    "pedagogical_manager": "المسؤول البيداغوجي",
+    "admin_manager": "المسؤول الإداري",
+    "director": "المدير",
+    "supplier": "مورد",
+    "admin": "مدير النظام"
+  },
+  "ai": {
+    "title": "مساعد إسبري",
+    "placeholder": "اطرح سؤالك حول إجراءات إسبري...",
+    "send": "إرسال",
+    "thinking": "المساعد يفكر...",
+    "sources": "المصادر",
+    "onlyProcedures": "أجيب فقط على الأسئلة المتعلقة بإجراءات جامعة إسبري الأكاديمية."
+  }
+}

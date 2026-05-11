@@ -1,0 +1,83 @@
+{
+  "common": {
+    "appName": "ESPRIT Procedure Hub",
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "search": "Search",
+    "filter": "Filter",
+    "export": "Export",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "confirm": "Confirm",
+    "close": "Close",
+    "yes": "Yes",
+    "no": "No",
+    "all": "All",
+    "noResults": "No results",
+    "error": "An error occurred",
+    "success": "Success",
+    "required": "Required",
+    "actions": "Actions",
+    "status": "Status"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "procedures": "Procedures",
+    "myRequests": "My Requests",
+    "internships": "Internships",
+    "events": "Events",
+    "finance": "Finance",
+    "messages": "Messages",
+    "notifications": "Notifications",
+    "admin": "Administration",
+    "users": "Users",
+    "departments": "Departments",
+    "analytics": "Analytics",
+    "settings": "Settings",
+    "profile": "Profile",
+    "logout": "Logout",
+    "aiAssistant": "AI Assistant"
+  },
+  "auth": {
+    "login": "Login",
+    "logout": "Logout",
+    "email": "Email",
+    "password": "Password",
+    "loginButton": "Sign in",
+    "loginTitle": "Welcome to ESPRIT Hub",
+    "loginSubtitle": "Sign in to access your procedures"
+  },
+  "procedures": {
+    "title": "Procedures",
+    "catalog": "Procedures Catalog",
+    "initiate": "Initiate",
+    "draft": "Draft",
+    "published": "Published",
+    "archived": "Archived",
+    "steps": "Steps",
+    "step": "Step"
+  },
+  "roles": {
+    "student": "Student",
+    "parent": "Parent",
+    "teacher": "Teacher",
+    "pedagogical_manager": "Pedagogical Manager",
+    "admin_manager": "Admin Manager",
+    "director": "Director",
+    "supplier": "Supplier",
+    "admin": "Administrator"
+  },
+  "ai": {
+    "title": "ESPRIT Assistant",
+    "placeholder": "Ask a question about ESPRIT procedures...",
+    "send": "Send",
+    "thinking": "Assistant is thinking...",
+    "sources": "Sources",
+    "onlyProcedures": "I only answer questions about ESPRIT academic procedures and environment."
+  }
+}
